@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: white;
+    font-weight: 800;
+    color: rgb(39, 250, 116);
+}
+
+#msg{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.new-game{
+    margin-top: 3vh;
+    padding: 4vmin;
+    border-radius: 1rem;
+    background-color: crimson;
+    color: white ;
+    border: none;
+}
+
+.hide{
+    display: none;
+}
+body{
+    /* background-color: blueviolet; */
+    text-align: center;
+    background-image: url(./bg3.jpg);
+    background-color: chocolate;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.container{
+    align-items: center;
+    /* width: 70vh; */
+    height: 70vh;
+    display: flex;
+    /* text-align: center; */
+    justify-content: center;
+    align-items: center;
+    /* background-color:sandybrown ; */
+
+}
+.box{
+    width: 60vmin;
+    height: 60vmin;
+    display: flex;
+    gap: 1.5vh;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.cell{
+    background: #ffffc7;
+    width: 18vh;
+    height: 18vh;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+    font-size: 9vmin;
+    color: #b0413e;
+}
+
+#reset{
+    margin-top: 3vh;
+    padding: 4vmin;
+    border-radius: 1rem;
+    background-color: crimson;
+    color: white ;
+    border: none;
+}
+
+
+
+
